@@ -11,6 +11,7 @@ class Settings(BaseSettings):
     app_env: str = "development"
     log_level: str = "INFO"
     frontend_origin: str = "http://localhost:3000"
+    database_url: str | None = None
 
 
 @lru_cache
